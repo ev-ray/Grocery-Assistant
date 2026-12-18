@@ -11,7 +11,9 @@ interface GroceriesViewProps {
   list: GroceryList;
   recipeIds: string[];
   onOpenLine: (line: ListLine) => void;
-  onAddToCart: () => void;
+  /** Walmart add-to-cart link for every mapped item. */
+  cartUrl: string;
+  onCartOpened: () => void;
 }
 
 const recipeTitle = (id: string) => recipeById.get(id)?.title ?? id;
@@ -55,7 +57,7 @@ function LineRow({ line, onOpen }: { line: ListLine; onOpen: () => void }) {
   );
 }
 
-export function GroceriesView({ list, recipeIds, onOpenLine, onAddToCart }: GroceriesViewProps) {
+export function GroceriesView({ list, recipeIds, onOpenLine, cartUrl, onCartOpened }: GroceriesViewProps) {
   const itemCount = list.toBuy.reduce((s, l) => s + (l.packages ?? []).reduce((n, p) => n + p.count, 0), 0);
   const unmapped = list.toBuy.filter((l) => !l.packages);
   const priced = list.unmappedCount === 0 && list.unpricedCount === 0;
@@ -153,10 +155,17 @@ export function GroceriesView({ list, recipeIds, onOpenLine, onAddToCart }: Groc
       </div>
 
       <div className="action-float">
-        <button type="button" className="capsule block glass tinted" onClick={onAddToCart} disabled={itemCount === 0}>
-          <ShoppingCart size={20} aria-hidden />
-          Add {plural(itemCount, "item")} to Walmart cart
-        </button>
+        {itemCount > 0 ? (
+          <a className="capsule block glass tinted" href={cartUrl} target="_blank" rel="noopener noreferrer" onClick={onCartOpened}>
+            <ShoppingCart size={20} aria-hidden />
+            Add {plural(itemCount, "item")} to Walmart cart
+          </a>
+        ) : (
+          <button type="button" className="capsule block glass tinted" disabled>
+            <ShoppingCart size={20} aria-hidden />
+            Choose products first
+          </button>
+        )}
       </div>
     </div>
   );

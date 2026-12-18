@@ -1956,5 +1956,3080 @@
    "from": "HelloFresh",
    "url": "https://www.hellofresh.com/recipes/steak-cheesy-eggs-over-nacho-hash-619d5381ec0d5b23b274db27"
   }
+ },
+ {
+  "id": "creamy-tuscan-chicken-spaghetti",
+  "title": "Creamy Tuscan Chicken Pasta",
+  "subtitle": "with sun-dried tomatoes, spinach and parmesan",
+  "cuisine": "Italian",
+  "tags": [
+   "pasta",
+   "quick",
+   "high-protein",
+   "comfort"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 25,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 670,
+   "protein": 48,
+   "carbs": 60,
+   "fat": 26
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/tuscan-chicken-linguine-5b9be2a530006c12a373f492"
+  },
+  "image": {
+   "src": "/recipes/creamy-tuscan-chicken-spaghetti.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/tuscan-chicken-linguine-5b9be2a530006c12a373f492"
+  },
+  "equipment": [
+   "large pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 10,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "spaghetti",
+    "quantity": 5
+   },
+   {
+    "ingredientId": "cream-cheese",
+    "quantity": 2,
+    "prep": "softened"
+   },
+   {
+    "ingredientId": "sun-dried-tomato",
+    "quantity": 3,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "spinach",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "parmesan",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 3,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "chicken-broth",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "italian-seasoning",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Boil the pasta",
+    "text": "Bring a large pot of salted water to a boil. Cook the spaghetti until al dente, 9 to 11 minutes. Save 1/2 cup pasta water, then drain."
+   },
+   {
+    "title": "Sear the chicken",
+    "text": "Pat the chicken dry and toss with 1 tsp Italian seasoning, half the salt and the pepper. Heat the olive oil in a large skillet over medium-high and cook the chicken, stirring now and then, until browned and 165°F inside, 5 to 7 minutes. Move to a plate."
+   },
+   {
+    "title": "Build the sauce",
+    "text": "Lower the heat to medium. Add the garlic, sun-dried tomatoes, remaining Italian seasoning and red pepper flakes and cook 1 minute. Pour in the broth, scraping up the browned bits, then whisk in the cream cheese until smooth."
+   },
+   {
+    "title": "Wilt the spinach",
+    "text": "Add the spinach a handful at a time and stir until wilted, about 1 minute. Stir in half the parmesan and the remaining salt."
+   },
+   {
+    "title": "Toss and serve",
+    "text": "Add the spaghetti, chicken and a splash of pasta water and toss until the sauce is glossy and clings to the pasta. Serve topped with the remaining parmesan. For more heat, finish with extra red pepper flakes."
+   }
+  ]
+ },
+ {
+  "id": "spicy-sausage-pepper-rigatoni",
+  "title": "Spicy Sausage and Pepper Rigatoni",
+  "subtitle": "with chicken, lemon and a creamy parmesan sauce",
+  "cuisine": "Italian",
+  "tags": [
+   "pasta",
+   "quick",
+   "comfort"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 25,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 710,
+   "protein": 46,
+   "carbs": 52,
+   "fat": 35
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/pork-sausage-rigatoni-in-a-creamy-sauce-6006f75b5ec9d449ff6e4951"
+  },
+  "image": {
+   "src": "/recipes/spicy-sausage-pepper-rigatoni.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/pork-sausage-rigatoni-in-a-creamy-sauce-6006f75b5ec9d449ff6e4951"
+  },
+  "equipment": [
+   "large pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "italian-sausage",
+    "quantity": 6,
+    "prep": "casings removed"
+   },
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 6,
+    "prep": "cut into 3/4-inch pieces"
+   },
+   {
+    "ingredientId": "pasta-short",
+    "quantity": 4.5,
+    "prep": "rigatoni"
+   },
+   {
+    "ingredientId": "bell-pepper",
+    "quantity": 1,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "whites and greens sliced separately"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 4,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "cream-cheese",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "sour-cream",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "parmesan",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 1,
+    "prep": "zested, then cut into wedges"
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.75
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "title": "Boil the pasta",
+    "text": "Bring a large pot of salted water to a boil. Cook the rigatoni until al dente, 10 to 12 minutes. Save 1/2 cup pasta water, then drain."
+   },
+   {
+    "title": "Cook the peppers",
+    "text": "Heat the olive oil in a large skillet over medium-high. Add the bell pepper and green onion whites with a pinch of salt and cook until softened and charred in spots, 4 to 5 minutes."
+   },
+   {
+    "title": "Brown the meat",
+    "text": "Add the sausage and chicken and season with the remaining salt and the pepper. Cook, breaking up the sausage, until browned and the chicken is cooked through, 6 to 7 minutes. Stir in 1/4 tsp red pepper flakes for the last 30 seconds. Pour off excess fat."
+   },
+   {
+    "title": "Make it creamy",
+    "text": "Add the cherry tomatoes and cook 1 minute. Turn the heat to medium-low and stir in the cream cheese, sour cream, half the parmesan, the lemon zest and 1/4 cup pasta water until smooth."
+   },
+   {
+    "title": "Toss and serve",
+    "text": "Add the rigatoni and toss, adding more pasta water if it looks tight. Serve topped with the remaining parmesan, green onion greens and a squeeze of lemon. For more heat, add the remaining red pepper flakes at the table."
+   }
+  ]
+ },
+ {
+  "id": "weeknight-beef-bolognese",
+  "title": "Weeknight Beef Bolognese",
+  "subtitle": "with spaghetti, milk-simmered tomato sauce and parmesan",
+  "cuisine": "Italian",
+  "tags": [
+   "pasta",
+   "comfort",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 720,
+   "protein": 46,
+   "carbs": 74,
+   "fat": 27
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/beef-bolognese-6450268cad90bff78000ec29"
+  },
+  "image": {
+   "src": "/recipes/weeknight-beef-bolognese.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/beef-bolognese-6450268cad90bff78000ec29"
+  },
+  "equipment": [
+   "large pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-beef",
+    "quantity": 10,
+    "prep": "90% lean"
+   },
+   {
+    "ingredientId": "spaghetti",
+    "quantity": 5
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 0.5,
+    "prep": "finely diced"
+   },
+   {
+    "ingredientId": "carrot",
+    "quantity": 1,
+    "prep": "finely diced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 3,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "tomato-paste",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "diced-tomatoes",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "milk",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "italian-seasoning",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "parmesan",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "butter",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the soffritto",
+    "text": "Heat the olive oil in a large skillet over medium. Add the onion and carrot with a pinch of salt and cook until soft, 5 minutes."
+   },
+   {
+    "title": "Brown the beef",
+    "text": "Turn the heat to medium-high, add the beef and garlic and cook, breaking it up, until browned with no pink left, 5 to 6 minutes. Stir in the tomato paste, Italian seasoning and red pepper flakes and cook 1 minute until the paste darkens."
+   },
+   {
+    "title": "Simmer the sauce",
+    "text": "Add the diced tomatoes and milk, season with the remaining salt and the pepper and bring to a bubble. Drop the heat to low and simmer, stirring now and then, until thick and rich, 12 to 15 minutes."
+   },
+   {
+    "title": "Boil the pasta",
+    "text": "Meanwhile, cook the spaghetti in a large pot of salted water until al dente, 9 to 11 minutes. Save 1/2 cup pasta water, then drain."
+   },
+   {
+    "title": "Toss and serve",
+    "text": "Add the spaghetti and butter to the sauce and toss, adding splashes of pasta water until glossy. Serve topped with the parmesan. For more heat, finish with extra red pepper flakes."
+   }
+  ]
+ },
+ {
+  "id": "lemon-panko-chicken-pesto-pasta",
+  "title": "Lemon Panko Chicken",
+  "subtitle": "with creamy pesto pasta, roasted zucchini and tomatoes",
+  "cuisine": "Italian",
+  "tags": [
+   "pasta",
+   "oven",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 750,
+   "protein": 49,
+   "carbs": 59,
+   "fat": 35
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/lemon-panko-chicken-and-creamy-pesto-pasta-689b158b2438b06e787a02f4"
+  },
+  "image": {
+   "src": "/recipes/lemon-panko-chicken-pesto-pasta.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/lemon-panko-chicken-and-creamy-pesto-pasta-689b158b2438b06e787a02f4"
+  },
+  "equipment": [
+   "sheet pan",
+   "large pot"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 10,
+    "prep": "2 small breasts, pounded to an even 3/4 inch"
+   },
+   {
+    "ingredientId": "pasta-short",
+    "quantity": 4,
+    "prep": "penne"
+   },
+   {
+    "ingredientId": "pesto",
+    "quantity": 2.5
+   },
+   {
+    "ingredientId": "cream-cheese",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "parmesan",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "panko",
+    "quantity": 6
+   },
+   {
+    "ingredientId": "mayo",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 1,
+    "prep": "zested, then quartered"
+   },
+   {
+    "ingredientId": "zucchini",
+    "quantity": 1,
+    "prep": "halved and sliced into half-moons"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 4,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "italian-seasoning",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Coat the chicken",
+    "text": "Heat the oven to 425°F. Mix the panko, lemon zest, half the parmesan, 1/2 tbsp olive oil and a pinch of salt. Season the chicken with the Italian seasoning, garlic powder, salt and pepper, spread the tops with the mayo and press on the panko."
+   },
+   {
+    "title": "Roast",
+    "text": "Set the chicken on one side of a sheet pan. Toss the zucchini on the other side with the remaining olive oil and a pinch of salt. Roast 18 to 20 minutes, until the crust is golden and the chicken is 165°F inside."
+   },
+   {
+    "title": "Boil the pasta",
+    "text": "Meanwhile, cook the penne in a large pot of salted water until al dente, 9 to 11 minutes. Save 1/2 cup pasta water, then drain and return to the pot."
+   },
+   {
+    "title": "Make it creamy",
+    "text": "Over low heat, stir the pesto, cream cheese and 1/4 cup pasta water into the penne until creamy. Fold in the roasted zucchini and the juice of 1 lemon wedge, adding more pasta water if needed."
+   },
+   {
+    "title": "Serve",
+    "text": "Toss the tomatoes with a pinch of salt. Divide the pasta between plates, top with the remaining parmesan and set the chicken alongside with the tomatoes spooned over. Serve with the remaining lemon wedges. For more heat, add red pepper flakes to the pasta."
+   }
+  ]
+ },
+ {
+  "id": "chicken-souvlaki-greek-salad",
+  "title": "Chicken Souvlaki",
+  "subtitle": "with tzatziki, Greek salad and warm naan",
+  "cuisine": "Greek",
+  "tags": [
+   "quick",
+   "high-protein",
+   "skillet"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 740,
+   "protein": 53,
+   "carbs": 60,
+   "fat": 32
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/chicken-souvlaki-kebabs-with-tzatziki-6891d8f63f6bb8e963125e82"
+  },
+  "image": {
+   "src": "/recipes/chicken-souvlaki-greek-salad.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/chicken-souvlaki-kebabs-with-tzatziki-6891d8f63f6bb8e963125e82"
+  },
+  "equipment": [
+   "large skillet",
+   "large bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-thigh",
+    "quantity": 12,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "naan",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "cucumber",
+    "quantity": 1,
+    "prep": "half grated and squeezed dry, half diced"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 5,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "red-onion",
+    "quantity": 0.5,
+    "prep": "half cut into 1-inch pieces, half thinly sliced"
+   },
+   {
+    "ingredientId": "bell-pepper",
+    "quantity": 0.5,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "romaine",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "feta",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 1,
+    "prep": "zested, then quartered"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "dried-dill",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "red-wine-vinegar",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Season the chicken",
+    "text": "Toss the chicken with 1 tbsp olive oil, the lemon zest, 1.5 tsp oregano, half the garlic, half the salt and the pepper. Let it sit while you make the tzatziki and salad."
+   },
+   {
+    "title": "Make the tzatziki",
+    "text": "Stir the yogurt with the grated cucumber, remaining garlic, dill, the juice of 1 lemon wedge and a pinch of salt."
+   },
+   {
+    "title": "Toss the salad",
+    "text": "In a large bowl, whisk the remaining olive oil, vinegar, remaining oregano and a pinch of salt. Add the romaine, diced cucumber, tomatoes and sliced red onion and toss. Crumble the feta over the top."
+   },
+   {
+    "title": "Sear the souvlaki",
+    "text": "Heat a large skillet over medium-high. Add the chicken, onion pieces and bell pepper in a single layer and cook, turning once, until charred at the edges and the chicken is 175°F inside, 8 to 10 minutes. Squeeze 1 lemon wedge over the pan."
+   },
+   {
+    "title": "Serve",
+    "text": "Warm the naan in the empty skillet, 30 seconds per side, and cut into wedges. Plate the chicken and vegetables with the salad, naan and a big spoonful of tzatziki, with the remaining lemon wedge. For more heat, sprinkle red pepper flakes over the chicken."
+   }
+  ]
+ },
+ {
+  "id": "greek-turkey-meatballs-orzo",
+  "title": "Greek Turkey Meatballs",
+  "subtitle": "with lemon orzo, roasted peppers and feta yogurt",
+  "cuisine": "Greek",
+  "tags": [
+   "oven",
+   "sheet-pan",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 730,
+   "protein": 51,
+   "carbs": 61,
+   "fat": 31
+  },
+  "source": {
+   "name": "Home Chef",
+   "url": "https://www.homechef.com/meals/greek-style-turkey-meatballs-d55caffc-2142-4451-81c4-086961493be5"
+  },
+  "image": {
+   "src": "/recipes/greek-turkey-meatballs-orzo.jpg",
+   "from": "Home Chef",
+   "url": "https://www.homechef.com/meals/greek-style-turkey-meatballs-d55caffc-2142-4451-81c4-086961493be5"
+  },
+  "equipment": [
+   "sheet pan",
+   "medium pot"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-turkey",
+    "quantity": 12
+   },
+   {
+    "ingredientId": "orzo",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "panko",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 1,
+    "prep": "quarter finely diced, the rest sliced"
+   },
+   {
+    "ingredientId": "bell-pepper",
+    "quantity": 1,
+    "prep": "sliced into strips"
+   },
+   {
+    "ingredientId": "parsley",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 1,
+    "prep": "zested and juiced"
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "feta",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1.25
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Shape the meatballs",
+    "text": "Heat the oven to 400°F. Mix the turkey, panko, diced onion, half the parsley, half the garlic, the oregano, 3/4 tsp salt and the pepper. Shape into 8 meatballs."
+   },
+   {
+    "title": "Roast",
+    "text": "Toss the sliced onion and bell pepper on a sheet pan with 1/2 tbsp olive oil and a pinch of salt. Nestle the meatballs among the vegetables and roast 18 to 22 minutes, until browned and 165°F inside."
+   },
+   {
+    "title": "Cook the orzo",
+    "text": "Meanwhile, boil the orzo in salted water until tender, 8 to 9 minutes. Drain and stir in the remaining olive oil, 1 tsp lemon zest, 1 tbsp lemon juice and a pinch of salt."
+   },
+   {
+    "title": "Make the feta yogurt",
+    "text": "Mash the yogurt with half the feta, the remaining garlic, 1 tsp lemon juice, the remaining zest and a pinch of salt. Loosen with water, 1 tsp at a time, until spoonable."
+   },
+   {
+    "title": "Serve",
+    "text": "Divide the orzo between plates and top with the peppers and onions, meatballs and feta yogurt. Finish with the remaining feta and parsley. For more heat, add red pepper flakes to the meatball mix."
+   }
+  ]
+ },
+ {
+  "id": "smashed-beef-gyro-tacos",
+  "title": "Smashed Beef Gyro Tacos",
+  "subtitle": "with tzatziki and quick-pickled onion and tomato relish",
+  "cuisine": "Greek",
+  "tags": [
+   "tacos",
+   "quick",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 25,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 720,
+   "protein": 49,
+   "carbs": 58,
+   "fat": 32
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/smashed-greek-gyro-tacos-with-tzatziki-68ad97ac34401f7221771a73"
+  },
+  "image": {
+   "src": "/recipes/smashed-beef-gyro-tacos.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/smashed-greek-gyro-tacos-with-tzatziki-68ad97ac34401f7221771a73"
+  },
+  "equipment": [
+   "large nonstick skillet",
+   "plastic wrap or parchment"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-beef",
+    "quantity": 12,
+    "prep": "90% lean"
+   },
+   {
+    "ingredientId": "flour-tortilla",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "cucumber",
+    "quantity": 0.5,
+    "prep": "half grated and squeezed dry, half diced"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 4,
+    "prep": "quartered"
+   },
+   {
+    "ingredientId": "red-onion",
+    "quantity": 0.25,
+    "prep": "finely diced"
+   },
+   {
+    "ingredientId": "red-wine-vinegar",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "dried-dill",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Pickle the onion",
+    "text": "Toss the red onion with the vinegar and a pinch of salt and let it sit while you cook. Just before serving, stir in the tomatoes and diced cucumber."
+   },
+   {
+    "title": "Make the tzatziki",
+    "text": "Stir the yogurt with the grated cucumber, garlic, dill, the juice of the lemon half and a pinch of salt."
+   },
+   {
+    "title": "Season and smash",
+    "text": "Mix the beef with the cumin, smoked paprika, oregano, garlic powder, remaining salt and pepper. Divide into 4 balls. Set each on a tortilla, cover with plastic wrap and press the meat out almost to the edges."
+   },
+   {
+    "title": "Sear the tacos",
+    "text": "Heat 1/2 tbsp olive oil in a large nonstick skillet over medium-high. Cook 2 tacos meat side down until browned and cooked through, 3 to 4 minutes, then flip and toast the tortilla 30 to 60 seconds. Repeat with the remaining oil and tacos."
+   },
+   {
+    "title": "Serve",
+    "text": "Fold the tacos and top with tzatziki and the onion and tomato relish. For more heat, add sliced jalapeño or red pepper flakes to the relish."
+   }
+  ]
+ },
+ {
+  "id": "turkish-chicken-kebab-bowls",
+  "title": "Turkish Chicken Kebab Bowls",
+  "subtitle": "with turmeric rice, roasted broccoli and garlic sauce",
+  "cuisine": "Turkish",
+  "tags": [
+   "bowl",
+   "oven",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 620,
+   "protein": 52,
+   "carbs": 54,
+   "fat": 21
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/turkish-spiced-chicken-and-turmeric-rice-695d668c5c0be345fe76af0f"
+  },
+  "image": {
+   "src": "/recipes/turkish-chicken-kebab-bowls.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/turkish-spiced-chicken-and-turmeric-rice-695d668c5c0be345fe76af0f"
+  },
+  "equipment": [
+   "small pot",
+   "sheet pan",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 12,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "turmeric",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "broccoli",
+    "quantity": 10,
+    "prep": "cut into florets"
+   },
+   {
+    "ingredientId": "carrot",
+    "quantity": 1,
+    "prep": "sliced on a diagonal"
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "mayo",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 1,
+    "prep": "zested, then halved"
+   },
+   {
+    "ingredientId": "tomato-paste",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "parsley",
+    "quantity": 0.25,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1.25
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, turmeric, 3/4 cup water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Roast the vegetables",
+    "text": "Heat the oven to 450°F. Toss the broccoli and carrot on a sheet pan with 1 tbsp olive oil and a pinch of salt. Roast 15 to 18 minutes, until browned at the edges."
+   },
+   {
+    "title": "Marinate the chicken",
+    "text": "Mix 2 tbsp of the yogurt with the tomato paste, cumin, smoked paprika, oregano, red pepper flakes, half the garlic, 3/4 tsp salt and the pepper. Toss the chicken in it."
+   },
+   {
+    "title": "Make the garlic sauce",
+    "text": "Stir the remaining yogurt with the mayo, remaining garlic, the juice of half the lemon and a pinch of salt. Thin with water until drizzly."
+   },
+   {
+    "title": "Sear the kebab",
+    "text": "Heat the remaining olive oil in a large skillet over medium-high. Cook the chicken in a single layer, turning once, until charred in spots and 165°F inside, 6 to 8 minutes."
+   },
+   {
+    "title": "Serve",
+    "text": "Fluff the rice with the lemon zest. Divide between bowls with the vegetables and chicken, drizzle with garlic sauce and scatter with parsley. Serve with the remaining lemon half. For more heat, add extra red pepper flakes to the sauce."
+   }
+  ]
+ },
+ {
+  "id": "chimichurri-steak-lemony-potatoes",
+  "title": "Chimichurri Steak",
+  "subtitle": "with lemony roasted potatoes and tomato cucumber salad",
+  "cuisine": "Argentinian",
+  "tags": [
+   "oven",
+   "high-protein",
+   "steak"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 40,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 640,
+   "protein": 42,
+   "carbs": 36,
+   "fat": 36
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/seared-sirloin-steak-with-chimichurri-6874ca1917c07728bfe45d14"
+  },
+  "image": {
+   "src": "/recipes/chimichurri-steak-lemony-potatoes.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/seared-sirloin-steak-with-chimichurri-6874ca1917c07728bfe45d14"
+  },
+  "equipment": [
+   "sheet pan",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "sirloin-steak",
+    "quantity": 12,
+    "prep": "about 1 inch thick"
+   },
+   {
+    "ingredientId": "potato",
+    "quantity": 12,
+    "prep": "cut into 1/2-inch wedges"
+   },
+   {
+    "ingredientId": "parsley",
+    "quantity": 0.5,
+    "prep": "finely chopped"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "red-wine-vinegar",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "lemon",
+    "quantity": 1,
+    "prep": "zested, then quartered"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 5,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "cucumber",
+    "quantity": 0.5,
+    "prep": "sliced into half-moons"
+   },
+   {
+    "ingredientId": "red-onion",
+    "quantity": 0.25,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "feta",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 3.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "title": "Roast the potatoes",
+    "text": "Heat the oven to 425°F. Toss the potatoes on a sheet pan with 1 tbsp olive oil, the smoked paprika and 1/2 tsp salt. Roast 25 to 30 minutes, flipping once, until crisp and tender."
+   },
+   {
+    "title": "Make the chimichurri",
+    "text": "Stir the parsley, garlic, 1 tbsp vinegar, oregano, red pepper flakes, 2 tbsp olive oil and a pinch of salt. Let it sit so the garlic mellows."
+   },
+   {
+    "title": "Sear the steak",
+    "text": "Pat the steak dry and season with 1/2 tsp salt and the pepper. Heat 1/2 tbsp olive oil in a large skillet over medium-high and cook 4 to 6 minutes per side, until 130°F for medium-rare. Rest 5 minutes."
+   },
+   {
+    "title": "Toss the salad",
+    "text": "Toss the tomatoes, cucumber and red onion with the remaining vinegar and a pinch of salt. Crumble over the feta."
+   },
+   {
+    "title": "Serve",
+    "text": "Toss the hot potatoes with the lemon zest and the juice of 1 lemon wedge. Slice the steak against the grain and spoon the chimichurri over. Serve with the potatoes, salad and remaining lemon wedges. For more heat, add extra red pepper flakes to the chimichurri."
+   }
+  ]
+ },
+ {
+  "id": "steak-crispy-chickpea-salad",
+  "title": "Steak and Crispy Chickpea Salad",
+  "subtitle": "with feta, cherry tomatoes and honey-dijon vinaigrette",
+  "cuisine": "American",
+  "tags": [
+   "salad",
+   "quick",
+   "high-protein",
+   "steak"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 25,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 690,
+   "protein": 51,
+   "carbs": 41,
+   "fat": 35
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/sirloin-steak-salad-and-red-pepper-dressing-6984eab3b064157a7895d17d"
+  },
+  "image": {
+   "src": "/recipes/steak-crispy-chickpea-salad.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/sirloin-steak-salad-and-red-pepper-dressing-6984eab3b064157a7895d17d"
+  },
+  "equipment": [
+   "large skillet",
+   "large bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "sirloin-steak",
+    "quantity": 12,
+    "prep": "about 1 inch thick"
+   },
+   {
+    "ingredientId": "chickpeas",
+    "quantity": 1,
+    "prep": "drained, rinsed and patted very dry"
+   },
+   {
+    "ingredientId": "romaine",
+    "quantity": 1,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "cucumber",
+    "quantity": 0.5,
+    "prep": "sliced into half-moons"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 5,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "red-onion",
+    "quantity": 0.25,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "feta",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "dijon",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "honey",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "red-wine-vinegar",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 2.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sear the steak",
+    "text": "Pat the steak dry and season with the garlic powder, half the smoked paprika, 1/2 tsp salt and the pepper. Heat 1/2 tbsp olive oil in a large skillet over medium-high and cook 4 to 6 minutes per side, until 130°F for medium-rare. Rest 5 minutes."
+   },
+   {
+    "title": "Crisp the chickpeas",
+    "text": "In the same skillet over medium-high, add the chickpeas with 1/2 tbsp olive oil, the remaining smoked paprika and a pinch of salt. Cook, shaking the pan, until crisp and golden, 5 to 6 minutes."
+   },
+   {
+    "title": "Make the vinaigrette",
+    "text": "In a large bowl, whisk the dijon, honey, vinegar, red pepper flakes, remaining olive oil and a pinch of salt until smooth."
+   },
+   {
+    "title": "Toss the salad",
+    "text": "Add the romaine, cucumber, tomatoes and red onion to the bowl with half the feta and toss to coat."
+   },
+   {
+    "title": "Serve",
+    "text": "Slice the steak thinly against the grain. Divide the salad between plates and top with the steak, crispy chickpeas and remaining feta. For more heat, add extra red pepper flakes to the dressing."
+   }
+  ]
+ },
+ {
+  "id": "jalapeno-popper-burgers",
+  "title": "Jalapeño Popper Burgers",
+  "subtitle": "with cream cheese, bacon, pickled jalapeño and sweet potato fries",
+  "cuisine": "American",
+  "tags": [
+   "burgers",
+   "oven",
+   "comfort"
+  ],
+  "activeMinutes": 25,
+  "totalMinutes": 40,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 820,
+   "protein": 45,
+   "carbs": 56,
+   "fat": 46
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/jalapeno-popper-burgers-5c2a5b09e3f3394fc378e942"
+  },
+  "image": {
+   "src": "/recipes/jalapeno-popper-burgers.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/jalapeno-popper-burgers-5c2a5b09e3f3394fc378e942"
+  },
+  "equipment": [
+   "sheet pan",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-beef",
+    "quantity": 10,
+    "prep": "90% lean"
+   },
+   {
+    "ingredientId": "brioche-bun",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "cream-cheese",
+    "quantity": 1.5,
+    "prep": "softened"
+   },
+   {
+    "ingredientId": "cheddar",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "bacon",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "jalapeno",
+    "quantity": 2,
+    "prep": "1 finely diced, 1 thinly sliced"
+   },
+   {
+    "ingredientId": "sweet-potato",
+    "quantity": 1,
+    "prep": "large, cut into 1/2-inch fries"
+   },
+   {
+    "ingredientId": "red-wine-vinegar",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "tomato",
+    "quantity": 1,
+    "prep": "sliced"
+   },
+   {
+    "ingredientId": "mayo",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "olive-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Roast the fries",
+    "text": "Heat the oven to 450°F. Toss the sweet potato with the olive oil, smoked paprika and 1/2 tsp salt on a sheet pan. Roast 22 to 25 minutes, flipping once, until browned at the edges."
+   },
+   {
+    "title": "Pickle and crisp",
+    "text": "Toss the sliced jalapeño with the vinegar and a pinch of salt. Cook the bacon in a large skillet over medium until crisp, 6 to 8 minutes, then chop. Keep the fat in the pan."
+   },
+   {
+    "title": "Make the filling",
+    "text": "Mix the cream cheese, cheddar, diced jalapeño and half the bacon. Stir the mayo with the grated garlic."
+   },
+   {
+    "title": "Stuff the patties",
+    "text": "Season the beef with the garlic powder, remaining salt and the pepper and shape into 4 thin patties a little wider than the buns. Spoon the filling onto 2 patties, top with the other 2 and pinch the edges to seal."
+   },
+   {
+    "title": "Cook the burgers",
+    "text": "Heat the bacon fat in the skillet over medium-high. Cook the patties 4 to 5 minutes per side, until 160°F in the center of the meat. Toast the buns cut side down in the pan for the last minute."
+   },
+   {
+    "title": "Build and serve",
+    "text": "Spread the garlic mayo on the buns and stack with the burgers, tomato, remaining bacon and pickled jalapeño. Serve with the fries. For more heat, keep the seeds in the diced jalapeño."
+   }
+  ]
+ },
+ {
+  "id": "loaded-baked-potato-soup",
+  "title": "Loaded Baked Potato Soup",
+  "subtitle": "with chicken, bacon, cheddar and green onion",
+  "cuisine": "American",
+  "tags": [
+   "soup",
+   "comfort",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 40,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 680,
+   "protein": 48,
+   "carbs": 53,
+   "fat": 30
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/loaded-baked-potato-soup-654a9e5533e8a37769159abd"
+  },
+  "image": {
+   "src": "/recipes/loaded-baked-potato-soup.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/loaded-baked-potato-soup-654a9e5533e8a37769159abd"
+  },
+  "equipment": [
+   "large pot",
+   "small bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "potato",
+    "quantity": 16,
+    "prep": "Yukon gold, cut into 1/2-inch pieces"
+   },
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 6,
+    "prep": "cut into 1/2-inch pieces"
+   },
+   {
+    "ingredientId": "bacon",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "chicken-broth",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "milk",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cheddar",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "sour-cream",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "whites and greens sliced separately"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "butter",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cornstarch",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "black-pepper",
+    "quantity": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "title": "Crisp the bacon",
+    "text": "Cook the bacon in a large pot over medium until crisp, 6 to 8 minutes. Move to a paper towel, then chop. Keep 1 tbsp fat in the pot."
+   },
+   {
+    "title": "Start the soup",
+    "text": "Add the butter, green onion whites and garlic to the pot and cook 1 minute. Add the potatoes, broth, milk, garlic powder, salt and pepper. Bring to a boil, then simmer, partly covered, until the potatoes are just tender, 10 minutes."
+   },
+   {
+    "title": "Add the chicken",
+    "text": "Stir in the chicken and simmer until cooked through and 165°F, 6 to 8 minutes. Mash about a third of the potatoes against the side of the pot to thicken."
+   },
+   {
+    "title": "Thicken and finish",
+    "text": "Whisk the cornstarch with 1 tbsp water and stir in. Simmer 2 minutes until thick. Take the pot off the heat, then stir in the yogurt and half the cheddar until smooth."
+   },
+   {
+    "title": "Load it up",
+    "text": "Ladle into bowls and top with the remaining cheddar, the bacon, sour cream and green onion greens. For more heat, finish with hot sauce or sliced jalapeño."
+   }
+  ]
+ },
+ {
+  "id": "thai-red-curry-chicken",
+  "title": "Red Curry Chicken",
+  "subtitle": "with bell pepper, coconut milk and lime rice",
+  "cuisine": "Thai",
+  "tags": [
+   "curry",
+   "one-pan",
+   "bowl",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 790,
+   "protein": 54,
+   "carbs": 76,
+   "fat": 30
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/spicy-coconut-red-curry-chicken-694ec77a01054b149ef75779"
+  },
+  "image": {
+   "src": "/recipes/thai-red-curry-chicken.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/spicy-coconut-red-curry-chicken-694ec77a01054b149ef75779"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-thigh",
+    "quantity": 16,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.75
+   },
+   {
+    "ingredientId": "red-curry-paste",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "coconut-milk",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "bell-pepper",
+    "quantity": 1,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 0.5,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "ginger",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "fish-sauce",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "brown-sugar",
+    "quantity": 0.33
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 1,
+    "prep": "zested, then quartered"
+   },
+   {
+    "ingredientId": "basil",
+    "quantity": 0.5,
+    "prep": "torn"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.25,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.75
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, 1.25 cups water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Brown the chicken",
+    "text": "Pat the chicken dry and season with 0.5 tsp salt. Heat the oil in a large skillet over medium-high and cook the chicken 5 to 6 minutes, turning once, until browned on most sides. It will finish cooking in the sauce."
+   },
+   {
+    "title": "Bloom the curry paste",
+    "text": "Add the onion and bell pepper and cook 3 minutes until just softened. Stir in the garlic, ginger and curry paste and cook 1 minute, until fragrant and the paste darkens a shade."
+   },
+   {
+    "title": "Simmer",
+    "text": "Shake the coconut milk well and pour it in with the fish sauce and brown sugar. Simmer over medium 8 to 10 minutes, stirring now and then, until the chicken reaches 175°F and the sauce coats a spoon."
+   },
+   {
+    "title": "Finish and serve",
+    "text": "Off the heat, stir in the basil and the juice of 2 lime wedges. Fluff the rice with the lime zest and remaining salt, then top with the curry, cilantro and remaining lime wedges. For more heat, stir in another tablespoon of curry paste with the first 3, or finish with sriracha."
+   }
+  ]
+ },
+ {
+  "id": "panang-beef-meatball-curry",
+  "title": "Panang Beef Meatballs",
+  "subtitle": "with peanut coconut curry, zucchini and lime rice",
+  "cuisine": "Thai",
+  "tags": [
+   "curry",
+   "bowl",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 780,
+   "protein": 48,
+   "carbs": 65,
+   "fat": 37
+  },
+  "source": {
+   "name": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/red-thai-inspired-beef-meatball-curry-6411f2ef7bee82308d5512ff"
+  },
+  "image": {
+   "src": "/recipes/panang-beef-meatball-curry.jpg",
+   "from": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/red-thai-inspired-beef-meatball-curry-6411f2ef7bee82308d5512ff"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet with lid",
+   "medium bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-beef",
+    "quantity": 12
+   },
+   {
+    "ingredientId": "panko",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 3,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "whites and greens sliced separately"
+   },
+   {
+    "ingredientId": "red-curry-paste",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "peanut-butter",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "coconut-milk",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "fish-sauce",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "brown-sugar",
+    "quantity": 0.33
+   },
+   {
+    "ingredientId": "zucchini",
+    "quantity": 1,
+    "prep": "quartered lengthwise and sliced"
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 1,
+    "prep": "zested, then quartered"
+   },
+   {
+    "ingredientId": "basil",
+    "quantity": 0.5,
+    "prep": "torn"
+   },
+   {
+    "ingredientId": "peanuts",
+    "quantity": 0.0625,
+    "prep": "roughly chopped"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.75
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, 1 cup water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Form the meatballs",
+    "text": "In a medium bowl, mix the beef, panko, 1 clove of the garlic, the green onion whites and 0.5 tsp salt with your hands until just combined. Roll into 12 balls."
+   },
+   {
+    "title": "Brown the meatballs",
+    "text": "Heat the oil in a large skillet over medium-high. Cook the meatballs 5 to 6 minutes, turning, until browned all over. Move to a plate; they will finish in the sauce."
+   },
+   {
+    "title": "Make the panang sauce",
+    "text": "In the same skillet, cook the zucchini 3 minutes until lightly browned. Add the remaining garlic and the curry paste and stir 1 minute. Whisk in the coconut milk, peanut butter, fish sauce and brown sugar until smooth."
+   },
+   {
+    "title": "Simmer",
+    "text": "Return the meatballs and any juices to the pan. Cover and simmer over medium-low 8 to 10 minutes, until the meatballs reach 160°F. Stir in the basil and the juice of 2 lime wedges."
+   },
+   {
+    "title": "Serve",
+    "text": "Fluff the rice with the lime zest and remaining salt. Spoon the meatballs and sauce over the rice and top with the peanuts, green onion greens and remaining lime wedges. For more heat, add sliced jalapeño or red pepper flakes at the table."
+   }
+  ]
+ },
+ {
+  "id": "green-curry-chicken-chickpeas",
+  "title": "Green Curry Chicken",
+  "subtitle": "with chickpeas, zucchini and jasmine rice",
+  "cuisine": "Thai",
+  "tags": [
+   "curry",
+   "one-pan",
+   "bowl",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 810,
+   "protein": 55,
+   "carbs": 85,
+   "fat": 28
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/thai-green-curry-with-chicken-and-chickpeas-65fb435bac4b9b4816461949"
+  },
+  "image": {
+   "src": "/recipes/green-curry-chicken-chickpeas.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/thai-green-curry-with-chicken-and-chickpeas-65fb435bac4b9b4816461949"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 12,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "chickpeas",
+    "quantity": 1,
+    "prep": "drained and rinsed"
+   },
+   {
+    "ingredientId": "zucchini",
+    "quantity": 1,
+    "prep": "halved lengthwise and sliced 1/2 inch thick"
+   },
+   {
+    "ingredientId": "green-curry-paste",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "coconut-milk",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "ginger",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "whites and greens sliced separately"
+   },
+   {
+    "ingredientId": "fish-sauce",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "brown-sugar",
+    "quantity": 0.33
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 1,
+    "prep": "quartered"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.75
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, 1 cup water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Sear the chicken",
+    "text": "Pat the chicken dry and season with 0.5 tsp salt. Heat the oil in a large skillet over medium-high and cook 4 to 5 minutes, stirring once or twice, until golden. Move to a plate."
+   },
+   {
+    "title": "Build the curry",
+    "text": "In the same skillet, cook the green onion whites, ginger and garlic 30 seconds. Add the zucchini and chickpeas and cook 3 minutes. Stir in the curry paste and cook 1 minute until fragrant."
+   },
+   {
+    "title": "Simmer",
+    "text": "Pour in the coconut milk, fish sauce and brown sugar and bring to a simmer. Return the chicken and simmer over medium 6 to 8 minutes, until the chicken reaches 165°F and the sauce thickens slightly."
+   },
+   {
+    "title": "Serve",
+    "text": "Squeeze in the juice of 2 lime wedges and season with the remaining salt. Serve over the rice with the cilantro, green onion greens and remaining lime wedges. For more heat, add sriracha or red pepper flakes at the table."
+   }
+  ]
+ },
+ {
+  "id": "thai-peanut-chicken-noodles",
+  "title": "Thai Peanut Chicken Noodles",
+  "subtitle": "with green beans, lime and crushed peanuts",
+  "cuisine": "Thai",
+  "tags": [
+   "noodles",
+   "stir-fry",
+   "quick",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 25,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 810,
+   "protein": 58,
+   "carbs": 83,
+   "fat": 29
+  },
+  "source": {
+   "name": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/thai-style-peanut-chicken-noodles-63332b26607fcf1c87822839"
+  },
+  "image": {
+   "src": "/recipes/thai-peanut-chicken-noodles.jpg",
+   "from": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/thai-style-peanut-chicken-noodles-63332b26607fcf1c87822839"
+  },
+  "equipment": [
+   "large pot",
+   "large skillet",
+   "small bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 12,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "spaghetti",
+    "quantity": 5
+   },
+   {
+    "ingredientId": "green-beans",
+    "quantity": 6,
+    "prep": "trimmed and cut into thirds"
+   },
+   {
+    "ingredientId": "peanut-butter",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "red-curry-paste",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "soy-sauce",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "honey",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "sriracha",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 1,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "ginger",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "whites and greens sliced separately"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "peanuts",
+    "quantity": 0.125,
+    "prep": "roughly chopped"
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cook the noodles",
+    "text": "Bring a large pot of salted water to a boil. Cook the spaghetti 6 minutes, add the green beans and cook 3 minutes more. Reserve 0.5 cup of the water, then drain and rinse briefly under cold water."
+   },
+   {
+    "title": "Mix the sauce",
+    "text": "In a small bowl, whisk the peanut butter, curry paste, soy sauce, honey, sriracha, juice of half the lime and 3 tbsp hot water until smooth."
+   },
+   {
+    "title": "Cook the chicken",
+    "text": "Season the chicken with the salt. Heat the oil in a large skillet over medium-high and cook 6 to 7 minutes, stirring occasionally, until golden and 165°F inside. Add the garlic, ginger and green onion whites and cook 1 minute."
+   },
+   {
+    "title": "Toss",
+    "text": "Add the noodles, green beans and peanut sauce to the skillet and toss over medium heat 1 to 2 minutes, adding splashes of the reserved water until glossy and coated."
+   },
+   {
+    "title": "Serve",
+    "text": "Divide between bowls and top with the peanuts, cilantro, green onion greens and the remaining lime cut into wedges. For more heat, add extra sriracha or red pepper flakes."
+   }
+  ]
+ },
+ {
+  "id": "thai-beef-larb-bowls",
+  "title": "Thai Beef Larb Bowls",
+  "subtitle": "with toasted rice, fresh herbs, cucumber and lime",
+  "cuisine": "Thai",
+  "tags": [
+   "bowl",
+   "quick",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 690,
+   "protein": 52,
+   "carbs": 83,
+   "fat": 18
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/thai-inspired-shrimp-larb-rice-bowls-68b82b78a567f2a94ecb75a5"
+  },
+  "image": {
+   "src": "/recipes/thai-beef-larb-bowls.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/thai-inspired-shrimp-larb-rice-bowls-68b82b78a567f2a94ecb75a5"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet",
+   "large bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-beef",
+    "quantity": 14
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.75,
+    "prep": "2 tbsp set aside for toasting"
+   },
+   {
+    "ingredientId": "fish-sauce",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "brown-sugar",
+    "quantity": 0.33
+   },
+   {
+    "ingredientId": "red-onion",
+    "quantity": 0.5,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "sliced"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "basil",
+    "quantity": 0.5,
+    "prep": "torn"
+   },
+   {
+    "ingredientId": "cucumber",
+    "quantity": 1,
+    "prep": "halved and sliced"
+   },
+   {
+    "ingredientId": "cherry-tomato",
+    "quantity": 5,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "romaine",
+    "quantity": 1,
+    "prep": "leaves separated"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "red-pepper-flakes",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 0.33
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.25
+   }
+  ],
+  "steps": [
+   {
+    "title": "Toast the rice",
+    "text": "Toast 2 tbsp of the rice in a large dry skillet over medium, shaking often, 4 to 5 minutes until deep golden. Let cool, then crush to a coarse powder in a zip-top bag with a rolling pin or in a mortar."
+   },
+   {
+    "title": "Cook the rice",
+    "text": "Bring the remaining rice, 1 cup water and the salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Prep the fresh things",
+    "text": "Toss the red onion with the juice of 1 lime in a large bowl. Slice the cucumber, halve the tomatoes and chop the herbs. Keep 6 to 8 whole romaine leaves for scooping and slice the rest."
+   },
+   {
+    "title": "Cook the beef",
+    "text": "Heat the oil in the same skillet over medium-high. Cook the beef and garlic 5 to 6 minutes, breaking it up, until browned with no pink left. Drain any fat."
+   },
+   {
+    "title": "Dress the larb",
+    "text": "Add the beef to the bowl with the onion. Stir in the fish sauce, brown sugar, red pepper flakes, juice of the second lime, green onions, most of the herbs and half the toasted rice. It should taste sour, salty and a little hot."
+   },
+   {
+    "title": "Serve",
+    "text": "Divide the rice between bowls and top with the sliced romaine, larb, cucumber and tomatoes. Scatter over the remaining toasted rice and herbs and use the whole leaves for scooping. For more heat, add more red pepper flakes or sriracha."
+   }
+  ]
+ },
+ {
+  "id": "butter-chicken",
+  "title": "Butter Chicken",
+  "subtitle": "with jasmine rice and cilantro",
+  "cuisine": "Indian",
+  "tags": [
+   "curry",
+   "one-pan",
+   "simmer",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 760,
+   "protein": 57,
+   "carbs": 71,
+   "fat": 27
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/indian-style-butter-chicken-and-rice-694053fe353e00bd89ba2d3e"
+  },
+  "image": {
+   "src": "/recipes/butter-chicken.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/indian-style-butter-chicken-and-rice-694053fe353e00bd89ba2d3e"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet",
+   "medium bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-thigh",
+    "quantity": 16,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "garam-masala",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "curry-powder",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "butter",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 0.5,
+    "prep": "finely diced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 3,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "ginger",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "tomato-paste",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "chicken-broth",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "cream-cheese",
+    "quantity": 2,
+    "prep": "softened"
+   },
+   {
+    "ingredientId": "brown-sugar",
+    "quantity": 0.33
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.75
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.25,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, 1.25 cups water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Season the chicken",
+    "text": "In a medium bowl, toss the chicken with the yogurt, 1 tsp garam masala, the curry powder and 0.5 tsp salt."
+   },
+   {
+    "title": "Sear the chicken",
+    "text": "Melt 1 tbsp butter in a large skillet over medium-high. Spread the chicken out and cook 3 minutes without stirring, then turn and cook 2 minutes until browned in spots. Move to a plate."
+   },
+   {
+    "title": "Build the sauce",
+    "text": "Lower the heat to medium and melt the remaining butter. Cook the onion 4 minutes until soft. Add the garlic, ginger, tomato paste, remaining garam masala, paprika and cumin and stir 1 to 2 minutes until brick red. Whisk in the broth, cream cheese and brown sugar until smooth."
+   },
+   {
+    "title": "Simmer",
+    "text": "Return the chicken and its juices. Simmer over medium-low 8 to 10 minutes, stirring now and then, until the chicken reaches 175°F and the sauce coats a spoon. Season with the remaining salt."
+   },
+   {
+    "title": "Serve",
+    "text": "Fluff the rice and top with the butter chicken and cilantro. For more heat, add red pepper flakes or a sliced jalapeño."
+   }
+  ]
+ },
+ {
+  "id": "chicken-spinach-korma",
+  "title": "Chicken and Spinach Korma",
+  "subtitle": "with garlic rice and toasted cashews",
+  "cuisine": "Indian",
+  "tags": [
+   "curry",
+   "one-pan",
+   "simmer",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 790,
+   "protein": 56,
+   "carbs": 74,
+   "fat": 29
+  },
+  "source": {
+   "name": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/chicken-and-spinach-korma-65255c20be675f371f8b4c3a"
+  },
+  "image": {
+   "src": "/recipes/chicken-spinach-korma.jpg",
+   "from": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/chicken-and-spinach-korma-65255c20be675f371f8b4c3a"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-breast",
+    "quantity": 14,
+    "prep": "cut into 1-inch pieces"
+   },
+   {
+    "ingredientId": "curry-powder",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "garam-masala",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 0.5,
+    "prep": "finely diced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 3,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "ginger",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "tomato-paste",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "coconut-milk",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "honey",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "spinach",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "cashews",
+    "quantity": 0.125,
+    "prep": "roughly chopped"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.75
+   },
+   {
+    "ingredientId": "butter",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Make the garlic rice",
+    "text": "Melt the butter in a small pot over medium. Add 1 clove of the garlic and the rice and stir 1 minute. Add 1.25 cups water and a pinch of salt, bring to a boil, cover and cook on low 15 minutes, then rest 5 minutes."
+   },
+   {
+    "title": "Toast the cashews",
+    "text": "Toast the cashews in a large dry skillet over medium, 2 to 3 minutes, until golden. Move to a plate."
+   },
+   {
+    "title": "Sear the chicken",
+    "text": "Heat the oil in the same skillet over medium-high. Season the chicken with 0.5 tsp salt and cook 5 to 6 minutes until browned on most sides."
+   },
+   {
+    "title": "Build the sauce",
+    "text": "Add the onion and cook 3 minutes. Stir in the remaining garlic, ginger, tomato paste, curry powder and garam masala for 1 minute. Add the coconut milk, honey, 0.25 cup water and the remaining salt, cover and simmer over medium-low 6 to 8 minutes, until the chicken reaches 165°F."
+   },
+   {
+    "title": "Finish with spinach",
+    "text": "Turn the heat to low. Stir in the yogurt, then the spinach a handful at a time until just wilted. Do not let it boil after the yogurt goes in."
+   },
+   {
+    "title": "Serve",
+    "text": "Fluff the rice and top with the korma and cashews. Korma is mild by nature; for more heat, add red pepper flakes or sriracha at the table."
+   }
+  ]
+ },
+ {
+  "id": "turkey-keema-peas",
+  "title": "Turkey Keema with Peas",
+  "subtitle": "with garlic naan, cashews and cilantro yogurt",
+  "cuisine": "Indian",
+  "tags": [
+   "skillet",
+   "one-pan",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 850,
+   "protein": 58,
+   "carbs": 77,
+   "fat": 36
+  },
+  "source": {
+   "name": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/minced-beef-and-pea-keema-curry-6138c2750216a576625c9352"
+  },
+  "image": {
+   "src": "/recipes/turkey-keema-peas.jpg",
+   "from": "HelloFresh UK",
+   "url": "https://www.hellofresh.co.uk/recipes/minced-beef-and-pea-keema-curry-6138c2750216a576625c9352"
+  },
+  "equipment": [
+   "large skillet",
+   "small skillet",
+   "baking sheet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "ground-turkey",
+    "quantity": 14
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 1,
+    "prep": "finely diced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 3,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "ginger",
+    "quantity": 1,
+    "prep": "grated"
+   },
+   {
+    "ingredientId": "garam-masala",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "curry-powder",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "tomato-paste",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "diced-tomatoes",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "peas",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "greek-yogurt",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "naan",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "butter",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cashews",
+    "quantity": 0.125,
+    "prep": "roughly chopped"
+   },
+   {
+    "ingredientId": "jalapeno",
+    "quantity": 1,
+    "prep": "thinly sliced, optional"
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Brown the turkey",
+    "text": "Heat the oven to 400°F. Heat the oil in a large skillet over medium-high and cook the turkey 5 to 6 minutes, breaking it into small crumbles, until browned."
+   },
+   {
+    "title": "Add the aromatics",
+    "text": "Add the onion and cook 4 minutes until soft. Stir in 2 cloves of the garlic, the ginger, tomato paste, garam masala, cumin and curry powder and cook 1 minute until fragrant."
+   },
+   {
+    "title": "Simmer",
+    "text": "Add the diced tomatoes, 0.25 cup water and 0.75 tsp salt. Simmer over medium 8 to 10 minutes until thick, stirring in the peas for the last 2 minutes."
+   },
+   {
+    "title": "Prep the toppings",
+    "text": "Toast the cashews in a small dry skillet 2 minutes. Stir the yogurt with half the cilantro and the remaining salt."
+   },
+   {
+    "title": "Warm the garlic naan",
+    "text": "Melt the butter with the remaining garlic, brush it over the naan and bake on a sheet 4 minutes until crisp at the edges."
+   },
+   {
+    "title": "Serve",
+    "text": "Spoon the keema into bowls and top with the cilantro yogurt, cashews and remaining cilantro. Serve the naan alongside for scooping. For more heat, scatter over the jalapeño and a pinch of red pepper flakes."
+   }
+  ]
+ },
+ {
+  "id": "carne-asada-steak-bowls",
+  "title": "Carne Asada Steak Bowls",
+  "subtitle": "with lime rice, pickled jalapeño and avocado crema",
+  "cuisine": "Mexican",
+  "tags": [
+   "bowl",
+   "quick",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 800,
+   "protein": 48,
+   "carbs": 76,
+   "fat": 35
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/carne-asada-steak-bowls-5d4866089697b100155ba6e9"
+  },
+  "image": {
+   "src": "/recipes/carne-asada-steak-bowls.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/carne-asada-steak-bowls-5d4866089697b100155ba6e9"
+  },
+  "equipment": [
+   "small pot",
+   "large skillet",
+   "2 small bowls"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "sirloin-steak",
+    "quantity": 12,
+    "prep": "cut into 1-inch cubes"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.75
+   },
+   {
+    "ingredientId": "green-onion",
+    "quantity": 3,
+    "prep": "sliced"
+   },
+   {
+    "ingredientId": "tomato",
+    "quantity": 1,
+    "prep": "diced"
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 2,
+    "prep": "1 zested, both quartered"
+   },
+   {
+    "ingredientId": "jalapeno",
+    "quantity": 1,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "avocado",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "sour-cream",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "cheddar",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.25,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "chili-powder",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "brown-sugar",
+    "quantity": 0.17
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, 1.25 cups water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Quick-pickle the jalapeño",
+    "text": "In a small bowl, combine the jalapeño, juice of 2 lime wedges, the brown sugar, 1 tbsp hot water and a pinch of salt. Leave the seeds in if you want it hotter."
+   },
+   {
+    "title": "Make the salsa and crema",
+    "text": "Toss the tomato with half the green onions, the cilantro, a squeeze of lime and a pinch of salt. In a second small bowl, mash the avocado with the sour cream, juice of 2 lime wedges and a pinch of salt."
+   },
+   {
+    "title": "Sear the steak",
+    "text": "Pat the steak dry and toss with the chili powder, cumin, garlic powder, oregano, paprika and 0.5 tsp salt. Heat the oil in a large skillet over high until shimmering and cook 3 to 4 minutes, turning once, until browned outside and pink in the middle."
+   },
+   {
+    "title": "Build the bowls",
+    "text": "Fluff the rice with the lime zest and remaining green onions. Top with the steak, salsa, avocado crema, cheddar and as much pickled jalapeño as you like, with the remaining lime wedges on the side."
+   }
+  ]
+ },
+ {
+  "id": "steak-street-tacos",
+  "title": "Steak Street Tacos",
+  "subtitle": "with charred onion, cilantro and lime crema",
+  "cuisine": "Mexican",
+  "tags": [
+   "tacos",
+   "quick",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 690,
+   "protein": 50,
+   "carbs": 59,
+   "fat": 29
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/one-pan-bavette-steak-tacos-6893471c1613dab71ecab0ab"
+  },
+  "image": {
+   "src": "/recipes/steak-street-tacos.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/one-pan-bavette-steak-tacos-6893471c1613dab71ecab0ab"
+  },
+  "equipment": [
+   "large skillet or cast-iron pan",
+   "medium bowl",
+   "small bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "sirloin-steak",
+    "quantity": 14,
+    "prep": "thinly sliced against the grain"
+   },
+   {
+    "ingredientId": "corn-tortilla",
+    "quantity": 8
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 1,
+    "prep": "half sliced, half finely minced"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 2,
+    "prep": "1 juiced, 1 in wedges"
+   },
+   {
+    "ingredientId": "jalapeno",
+    "quantity": 1,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "sour-cream",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "salsa",
+    "quantity": 0.25
+   },
+   {
+    "ingredientId": "chili-powder",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "garlic-powder",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "smoked-paprika",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marinate the steak",
+    "text": "In a medium bowl, toss the steak with the chili powder, cumin, garlic powder, oregano, paprika, 0.75 tsp salt, half the lime juice and 0.5 tbsp oil. Let it sit 10 minutes while you prep."
+   },
+   {
+    "title": "Prep the toppings",
+    "text": "Mix the minced onion with the cilantro. In a small bowl, stir the sour cream with the remaining lime juice and a pinch of salt."
+   },
+   {
+    "title": "Char the onion",
+    "text": "Heat the remaining oil in a large skillet over high. Cook the sliced onion 3 to 4 minutes until charred at the edges and just tender. Move to a plate."
+   },
+   {
+    "title": "Sear the steak",
+    "text": "Add the steak in a single layer, in two batches if needed, and cook 1 to 2 minutes per side until well browned. Move to a board and chop into small pieces."
+   },
+   {
+    "title": "Warm the tortillas",
+    "text": "Char the tortillas one at a time in the hot dry skillet or over a gas flame, about 20 seconds per side. Keep them wrapped in a towel."
+   },
+   {
+    "title": "Assemble",
+    "text": "Fill the tortillas with steak, charred onion, the onion-cilantro mix, salsa and lime crema. Serve with jalapeño and lime wedges. For more heat, use a hot salsa or keep the jalapeño seeds."
+   }
+  ]
+ },
+ {
+  "id": "chicken-tinga-tacos",
+  "title": "Chicken Tinga Tacos",
+  "subtitle": "with chipotle tomato sauce and creamy lime slaw",
+  "cuisine": "Mexican",
+  "tags": [
+   "tacos",
+   "one-pan",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 35,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 830,
+   "protein": 55,
+   "carbs": 89,
+   "fat": 30
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/spicy-tinga-style-chicken-tacos-684ff1e141dee31aa69cc7a5"
+  },
+  "image": {
+   "src": "/recipes/chicken-tinga-tacos.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/spicy-tinga-style-chicken-tacos-684ff1e141dee31aa69cc7a5"
+  },
+  "equipment": [
+   "large skillet with lid",
+   "medium bowl"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "chicken-thigh",
+    "quantity": 14
+   },
+   {
+    "ingredientId": "yellow-onion",
+    "quantity": 0.5,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "chipotle-powder",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "oregano",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "cumin",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "tomato-paste",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "salsa",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "flour-tortilla",
+    "quantity": 6
+   },
+   {
+    "ingredientId": "cabbage-slaw",
+    "quantity": 4
+   },
+   {
+    "ingredientId": "mayo",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "sour-cream",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 1,
+    "prep": "halved"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 1
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sear the chicken",
+    "text": "Pat the chicken thighs dry and season with 0.5 tsp salt. Heat the oil in a large skillet over medium-high and cook 4 minutes per side until well browned. Move to a plate."
+   },
+   {
+    "title": "Build the tinga sauce",
+    "text": "Lower the heat to medium. Cook the onion 3 minutes, then stir in the garlic, tomato paste, chipotle powder, oregano and cumin for 1 minute. Add the salsa and 0.5 cup water and scrape up the browned bits."
+   },
+   {
+    "title": "Simmer and shred",
+    "text": "Return the chicken, cover and simmer over medium-low 12 to 15 minutes until tender and 175°F. Shred in the pan with two forks and simmer uncovered 2 to 3 minutes until the sauce clings."
+   },
+   {
+    "title": "Make the slaw",
+    "text": "In a medium bowl, toss the slaw mix with the mayo, sour cream, juice of half the lime, half the cilantro and the remaining salt."
+   },
+   {
+    "title": "Assemble",
+    "text": "Warm the tortillas in a dry pan or wrapped in damp paper towels in the microwave 30 seconds. Fill with the tinga, slaw and remaining cilantro and serve with the remaining lime in wedges. For more heat, add another 0.5 tsp chipotle powder to the sauce."
+   }
+  ]
+ },
+ {
+  "id": "chili-lime-shrimp-bowls",
+  "title": "Chili-Lime Shrimp Bowls",
+  "subtitle": "with smoky black beans, charred peppers and feta",
+  "cuisine": "Mexican",
+  "tags": [
+   "bowl",
+   "seafood",
+   "quick",
+   "high-protein"
+  ],
+  "activeMinutes": 20,
+  "totalMinutes": 30,
+  "servings": 2,
+  "nutritionPerServing": {
+   "calories": 800,
+   "protein": 61,
+   "carbs": 88,
+   "fat": 26
+  },
+  "source": {
+   "name": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/mexican-shrimp-and-black-bean-rice-bowls-69cd567d2898d990f03460b1"
+  },
+  "image": {
+   "src": "/recipes/chili-lime-shrimp-bowls.jpg",
+   "from": "HelloFresh",
+   "url": "https://www.hellofresh.com/recipes/mexican-shrimp-and-black-bean-rice-bowls-69cd567d2898d990f03460b1"
+  },
+  "equipment": [
+   "small pot",
+   "medium pot",
+   "large skillet"
+  ],
+  "ingredients": [
+   {
+    "ingredientId": "shrimp",
+    "quantity": 14,
+    "prep": "peeled, deveined and thawed"
+   },
+   {
+    "ingredientId": "black-beans",
+    "quantity": 1,
+    "prep": "drained and rinsed"
+   },
+   {
+    "ingredientId": "jasmine-rice",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "bell-pepper",
+    "quantity": 1,
+    "prep": "thinly sliced"
+   },
+   {
+    "ingredientId": "red-onion",
+    "quantity": 1,
+    "prep": "half diced, half sliced"
+   },
+   {
+    "ingredientId": "garlic",
+    "quantity": 2,
+    "prep": "minced"
+   },
+   {
+    "ingredientId": "taco-seasoning",
+    "quantity": 3
+   },
+   {
+    "ingredientId": "feta",
+    "quantity": 2
+   },
+   {
+    "ingredientId": "salsa",
+    "quantity": 0.5
+   },
+   {
+    "ingredientId": "lime",
+    "quantity": 1,
+    "prep": "zested, then quartered"
+   },
+   {
+    "ingredientId": "cilantro",
+    "quantity": 0.5,
+    "prep": "chopped"
+   },
+   {
+    "ingredientId": "butter",
+    "quantity": 1
+   },
+   {
+    "ingredientId": "vegetable-oil",
+    "quantity": 1.5
+   },
+   {
+    "ingredientId": "salt",
+    "quantity": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "title": "Start the rice",
+    "text": "Bring the rice, 1 cup water and a pinch of salt to a boil in a small pot. Cover, drop the heat to low and cook 15 minutes, then rest off the heat 5 minutes."
+   },
+   {
+    "title": "Simmer the beans",
+    "text": "Heat 0.5 tbsp oil in a medium pot over medium. Cook the diced onion 3 minutes, add the garlic and 1 tsp taco seasoning for 30 seconds, then the beans and 0.25 cup water. Simmer 5 minutes, mashing a few beans to thicken."
+   },
+   {
+    "title": "Char the peppers",
+    "text": "Heat 0.5 tbsp oil in a large skillet over medium-high. Cook the bell pepper and sliced onion with a pinch of salt 4 to 5 minutes until charred in spots. Move to a plate."
+   },
+   {
+    "title": "Cook the shrimp",
+    "text": "Pat the shrimp very dry and toss with the remaining 2 tsp taco seasoning. Add the remaining oil to the skillet and cook the shrimp in one layer 1 to 2 minutes per side until pink and just opaque. Off the heat, stir in the butter and the juice of 2 lime wedges."
+   },
+   {
+    "title": "Build the bowls",
+    "text": "Fluff the rice with the lime zest, half the cilantro and the remaining salt. Top with the beans, peppers and shrimp, then the salsa, feta, remaining cilantro and lime wedges. For more heat, add sriracha or a hot salsa."
+   }
+  ]
  }
 ]

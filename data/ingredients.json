@@ -225,7 +225,7 @@
  },
  {
   "id": "jalapeno",
-  "name": "Jalape\u00f1o",
+  "name": "Jalapeño",
   "category": "produce",
   "unit": "each",
   "shelfLifeDays": 10,
@@ -837,6 +837,70 @@
   "category": "pantry",
   "unit": "tbsp",
   "shelfLifeDays": 730,
+  "staple": true
+ },
+ {
+  "id": "dried-dill",
+  "name": "Dried dill",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "turmeric",
+  "name": "Ground turmeric",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "red-curry-paste",
+  "name": "Thai red curry paste (jar)",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "peanut-butter",
+  "name": "Creamy peanut butter",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "green-curry-paste",
+  "name": "Thai green curry paste (jar)",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "garam-masala",
+  "name": "Garam masala",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "cashews",
+  "name": "Roasted cashews",
+  "category": "pantry",
+  "unit": "cup",
+  "shelfLifeDays": 180,
+  "staple": false
+ },
+ {
+  "id": "chipotle-powder",
+  "name": "Ground chipotle chile",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
   "staple": true
  }
 ]

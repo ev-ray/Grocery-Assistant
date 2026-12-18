@@ -9,6 +9,12 @@ import { GroceriesView } from "@/views/GroceriesView";
 import { MenuView } from "@/views/MenuView";
 import { RecipeView } from "@/views/RecipeView";
 import { getIngredient } from "@/lib/catalog";
+import { MockApp } from "../MockApp";
+import WeekPage from "@/app/(app)/week/page";
+import KitchenPage from "@/app/(app)/kitchen/page";
+import StaplesPage from "@/app/(app)/kitchen/staples/page";
+import ProductsPage from "@/app/(app)/kitchen/products/page";
+import GroceriesPage from "@/app/(app)/groceries/page";
 
 /*
  * Design preview with sample data. Product names and prices here are
@@ -97,11 +103,28 @@ export default function Preview({ params }: { params: Promise<{ screen: string }
     );
   }
 
+  const PAGES: Record<string, [() => React.ReactNode, string]> = {
+    week: [WeekPage, "/week"],
+    kitchen: [KitchenPage, "/kitchen"],
+    staples: [StaplesPage, "/kitchen"],
+    products: [ProductsPage, "/kitchen"],
+    "groceries-live": [GroceriesPage, "/groceries"],
+  };
+  if (PAGES[screen]) {
+    const [Page, tab] = PAGES[screen];
+    return (
+      <MockApp products={products} picked={picked} ordered={picked}>
+        <Page />
+        <TabBar active={tab} />
+      </MockApp>
+    );
+  }
+
   if (screen === "groceries") {
     const list = buildGroceryList(input);
     return (
       <>
-        <GroceriesView list={list} recipeIds={picked} onOpenLine={() => {}} onAddToCart={() => {}} />
+        <GroceriesView list={list} recipeIds={picked} onOpenLine={() => {}} cartUrl="#" onCartOpened={() => {}} />
         <TabBar active="/groceries" groceryBadge={list.toBuy.length} />
       </>
     );
