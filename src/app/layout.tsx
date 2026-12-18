@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-export const APP_NAME = "Grocery Assistant";
+const APP_NAME = "Grocery Assistant";
 
 export const metadata: Metadata = {
   title: APP_NAME,
