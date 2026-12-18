@@ -1,0 +1,842 @@
+[
+ {
+  "id": "chicken-breast",
+  "name": "Boneless skinless chicken breast",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 3,
+  "staple": false
+ },
+ {
+  "id": "chicken-thigh",
+  "name": "Boneless skinless chicken thighs",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 3,
+  "staple": false
+ },
+ {
+  "id": "ground-beef",
+  "name": "Lean ground beef (93/7)",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 3,
+  "staple": false
+ },
+ {
+  "id": "ground-turkey",
+  "name": "Lean ground turkey (93/7)",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 3,
+  "staple": false
+ },
+ {
+  "id": "sirloin-steak",
+  "name": "Sirloin steak",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 4,
+  "staple": false
+ },
+ {
+  "id": "pork-tenderloin",
+  "name": "Pork tenderloin",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 4,
+  "staple": false
+ },
+ {
+  "id": "italian-sausage",
+  "name": "Italian chicken sausage links",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "bacon",
+  "name": "Bacon",
+  "category": "meat",
+  "unit": "slice",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "shrimp",
+  "name": "Frozen raw shrimp, peeled and deveined",
+  "category": "frozen",
+  "unit": "oz",
+  "shelfLifeDays": 90,
+  "staple": false
+ },
+ {
+  "id": "salmon",
+  "name": "Salmon fillets",
+  "category": "meat",
+  "unit": "oz",
+  "shelfLifeDays": 2,
+  "staple": false
+ },
+ {
+  "id": "cod",
+  "name": "Frozen cod fillets",
+  "category": "frozen",
+  "unit": "oz",
+  "shelfLifeDays": 90,
+  "staple": false
+ },
+ {
+  "id": "eggs",
+  "name": "Large eggs",
+  "category": "dairy",
+  "unit": "each",
+  "shelfLifeDays": 28,
+  "staple": false
+ },
+ {
+  "id": "greek-yogurt",
+  "name": "Plain nonfat Greek yogurt",
+  "category": "dairy",
+  "unit": "cup",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "cottage-cheese",
+  "name": "Low-fat cottage cheese",
+  "category": "dairy",
+  "unit": "cup",
+  "shelfLifeDays": 10,
+  "staple": false
+ },
+ {
+  "id": "sour-cream",
+  "name": "Light sour cream",
+  "category": "dairy",
+  "unit": "tbsp",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "cheddar",
+  "name": "Shredded sharp cheddar",
+  "category": "dairy",
+  "unit": "cup",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "mozzarella",
+  "name": "Shredded mozzarella",
+  "category": "dairy",
+  "unit": "cup",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "parmesan",
+  "name": "Grated parmesan",
+  "category": "dairy",
+  "unit": "tbsp",
+  "shelfLifeDays": 30,
+  "staple": false
+ },
+ {
+  "id": "feta",
+  "name": "Crumbled feta",
+  "category": "dairy",
+  "unit": "oz",
+  "shelfLifeDays": 10,
+  "staple": false
+ },
+ {
+  "id": "cream-cheese",
+  "name": "Light cream cheese",
+  "category": "dairy",
+  "unit": "oz",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "butter",
+  "name": "Butter",
+  "category": "dairy",
+  "unit": "tbsp",
+  "shelfLifeDays": 60,
+  "staple": true
+ },
+ {
+  "id": "milk",
+  "name": "Milk",
+  "category": "dairy",
+  "unit": "cup",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "yellow-onion",
+  "name": "Yellow onion",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 30,
+  "staple": false
+ },
+ {
+  "id": "red-onion",
+  "name": "Red onion",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 30,
+  "staple": false
+ },
+ {
+  "id": "garlic",
+  "name": "Garlic",
+  "category": "produce",
+  "unit": "clove",
+  "shelfLifeDays": 30,
+  "staple": false
+ },
+ {
+  "id": "ginger",
+  "name": "Fresh ginger",
+  "category": "produce",
+  "unit": "inch",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "green-onion",
+  "name": "Green onions",
+  "category": "produce",
+  "unit": "stalk",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "bell-pepper",
+  "name": "Bell pepper",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "jalapeno",
+  "name": "Jalape\u00f1o",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 10,
+  "staple": false
+ },
+ {
+  "id": "broccoli",
+  "name": "Broccoli florets",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "zucchini",
+  "name": "Zucchini",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "spinach",
+  "name": "Baby spinach",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "romaine",
+  "name": "Romaine hearts",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "cabbage-slaw",
+  "name": "Shredded coleslaw mix",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "cucumber",
+  "name": "Cucumber",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "tomato",
+  "name": "Roma tomato",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "cherry-tomato",
+  "name": "Cherry tomatoes",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "avocado",
+  "name": "Avocado",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 4,
+  "staple": false
+ },
+ {
+  "id": "potato",
+  "name": "Yukon gold potatoes",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "sweet-potato",
+  "name": "Sweet potato",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "green-beans",
+  "name": "Green beans",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "mushrooms",
+  "name": "Sliced cremini mushrooms",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "carrot",
+  "name": "Carrots",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "lime",
+  "name": "Lime",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "lemon",
+  "name": "Lemon",
+  "category": "produce",
+  "unit": "each",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "cilantro",
+  "name": "Cilantro",
+  "category": "produce",
+  "unit": "bunch",
+  "shelfLifeDays": 5,
+  "staple": false
+ },
+ {
+  "id": "parsley",
+  "name": "Flat-leaf parsley",
+  "category": "produce",
+  "unit": "bunch",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "basil",
+  "name": "Fresh basil",
+  "category": "produce",
+  "unit": "oz",
+  "shelfLifeDays": 4,
+  "staple": false
+ },
+ {
+  "id": "jasmine-rice",
+  "name": "Jasmine rice",
+  "category": "pantry",
+  "unit": "cup",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "microwave-rice",
+  "name": "Microwave jasmine rice pouch",
+  "category": "pantry",
+  "unit": "each",
+  "shelfLifeDays": 270,
+  "staple": false
+ },
+ {
+  "id": "pasta-short",
+  "name": "Short pasta (penne or rigatoni)",
+  "category": "pantry",
+  "unit": "oz",
+  "shelfLifeDays": 365,
+  "staple": false
+ },
+ {
+  "id": "spaghetti",
+  "name": "Spaghetti",
+  "category": "pantry",
+  "unit": "oz",
+  "shelfLifeDays": 365,
+  "staple": false
+ },
+ {
+  "id": "orzo",
+  "name": "Orzo",
+  "category": "pantry",
+  "unit": "oz",
+  "shelfLifeDays": 365,
+  "staple": false
+ },
+ {
+  "id": "flour-tortilla",
+  "name": "Flour tortillas, 8 inch",
+  "category": "bakery",
+  "unit": "each",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "corn-tortilla",
+  "name": "Corn tortillas",
+  "category": "bakery",
+  "unit": "each",
+  "shelfLifeDays": 21,
+  "staple": false
+ },
+ {
+  "id": "naan",
+  "name": "Naan",
+  "category": "bakery",
+  "unit": "each",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "brioche-bun",
+  "name": "Brioche buns",
+  "category": "bakery",
+  "unit": "each",
+  "shelfLifeDays": 7,
+  "staple": false
+ },
+ {
+  "id": "panko",
+  "name": "Panko breadcrumbs",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "couscous",
+  "name": "Pearl couscous",
+  "category": "pantry",
+  "unit": "oz",
+  "shelfLifeDays": 365,
+  "staple": false
+ },
+ {
+  "id": "black-beans",
+  "name": "Canned black beans",
+  "category": "pantry",
+  "unit": "can",
+  "shelfLifeDays": 730,
+  "staple": false
+ },
+ {
+  "id": "chickpeas",
+  "name": "Canned chickpeas",
+  "category": "pantry",
+  "unit": "can",
+  "shelfLifeDays": 730,
+  "staple": false
+ },
+ {
+  "id": "diced-tomatoes",
+  "name": "Canned diced tomatoes",
+  "category": "pantry",
+  "unit": "can",
+  "shelfLifeDays": 730,
+  "staple": false
+ },
+ {
+  "id": "marinara",
+  "name": "Marinara sauce",
+  "category": "pantry",
+  "unit": "cup",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "chicken-broth",
+  "name": "Chicken broth",
+  "category": "pantry",
+  "unit": "cup",
+  "shelfLifeDays": 10,
+  "staple": false
+ },
+ {
+  "id": "coconut-milk",
+  "name": "Canned light coconut milk",
+  "category": "pantry",
+  "unit": "can",
+  "shelfLifeDays": 730,
+  "staple": false
+ },
+ {
+  "id": "salsa",
+  "name": "Chunky salsa",
+  "category": "pantry",
+  "unit": "cup",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "pesto",
+  "name": "Basil pesto",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 14,
+  "staple": false
+ },
+ {
+  "id": "sun-dried-tomato",
+  "name": "Sun-dried tomatoes in oil",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 60,
+  "staple": false
+ },
+ {
+  "id": "corn",
+  "name": "Frozen corn",
+  "category": "frozen",
+  "unit": "cup",
+  "shelfLifeDays": 180,
+  "staple": false
+ },
+ {
+  "id": "peas",
+  "name": "Frozen peas",
+  "category": "frozen",
+  "unit": "cup",
+  "shelfLifeDays": 180,
+  "staple": false
+ },
+ {
+  "id": "edamame",
+  "name": "Frozen shelled edamame",
+  "category": "frozen",
+  "unit": "cup",
+  "shelfLifeDays": 180,
+  "staple": false
+ },
+ {
+  "id": "olive-oil",
+  "name": "Olive oil",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "vegetable-oil",
+  "name": "Vegetable oil",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "sesame-oil",
+  "name": "Toasted sesame oil",
+  "category": "pantry",
+  "unit": "tsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "soy-sauce",
+  "name": "Soy sauce",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "honey",
+  "name": "Honey",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 730,
+  "staple": true
+ },
+ {
+  "id": "sriracha",
+  "name": "Sriracha",
+  "category": "pantry",
+  "unit": "tsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "rice-vinegar",
+  "name": "Rice vinegar",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 730,
+  "staple": true
+ },
+ {
+  "id": "red-wine-vinegar",
+  "name": "Red wine vinegar",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 730,
+  "staple": true
+ },
+ {
+  "id": "dijon",
+  "name": "Dijon mustard",
+  "category": "pantry",
+  "unit": "tsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "mayo",
+  "name": "Mayonnaise",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 60,
+  "staple": true
+ },
+ {
+  "id": "hoisin",
+  "name": "Hoisin sauce",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "gochujang",
+  "name": "Gochujang",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "bbq-sauce",
+  "name": "BBQ sauce",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "buffalo-sauce",
+  "name": "Buffalo hot sauce",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 365,
+  "staple": true
+ },
+ {
+  "id": "teriyaki",
+  "name": "Teriyaki sauce",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 180,
+  "staple": true
+ },
+ {
+  "id": "brown-sugar",
+  "name": "Brown sugar",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 730,
+  "staple": true
+ },
+ {
+  "id": "cornstarch",
+  "name": "Cornstarch",
+  "category": "pantry",
+  "unit": "tsp",
+  "shelfLifeDays": 730,
+  "staple": true
+ },
+ {
+  "id": "tomato-paste",
+  "name": "Tomato paste",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 30,
+  "staple": false
+ },
+ {
+  "id": "salt",
+  "name": "Kosher salt",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "black-pepper",
+  "name": "Black pepper",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "garlic-powder",
+  "name": "Garlic powder",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "onion-powder",
+  "name": "Onion powder",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "smoked-paprika",
+  "name": "Smoked paprika",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "chili-powder",
+  "name": "Chili powder",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "cumin",
+  "name": "Ground cumin",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "italian-seasoning",
+  "name": "Italian seasoning",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "red-pepper-flakes",
+  "name": "Crushed red pepper",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "oregano",
+  "name": "Dried oregano",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "curry-powder",
+  "name": "Curry powder",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "taco-seasoning",
+  "name": "Taco seasoning",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "everything-bagel",
+  "name": "Everything bagel seasoning",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "sesame-seeds",
+  "name": "Sesame seeds",
+  "category": "spice",
+  "unit": "tsp",
+  "shelfLifeDays": 1095,
+  "staple": true
+ },
+ {
+  "id": "peanuts",
+  "name": "Roasted peanuts",
+  "category": "pantry",
+  "unit": "cup",
+  "shelfLifeDays": 180,
+  "staple": false
+ },
+ {
+  "id": "fish-sauce",
+  "name": "Fish sauce",
+  "category": "pantry",
+  "unit": "tbsp",
+  "shelfLifeDays": 730,
+  "staple": true
+ }
+]
