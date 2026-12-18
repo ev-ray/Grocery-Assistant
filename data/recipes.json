@@ -29,8 +29,7 @@
   "ingredients": [
    {
     "ingredientId": "chicken-thigh",
-    "quantity": 14,
-    "prep": "boneless, skinless"
+    "quantity": 14
    },
    {
     "ingredientId": "jasmine-rice",
@@ -915,8 +914,7 @@
   "ingredients": [
    {
     "ingredientId": "chicken-thigh",
-    "quantity": 14,
-    "prep": "boneless, skinless"
+    "quantity": 14
    },
    {
     "ingredientId": "orzo",

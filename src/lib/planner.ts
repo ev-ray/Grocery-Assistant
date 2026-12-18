@@ -122,9 +122,10 @@ export function choosePackages(
       let score: number;
       let cost: number | null = null;
       if (allPriced) {
-        cost = counts.reduce((s, c, j) => s + c * sorted[j].price!, 0);
+        const total = counts.reduce((s, c, j) => s + c * sorted[j].price!, 0);
         const credit = keeps ? excess * cheapestUnit * 0.85 : 0;
-        score = cost - credit + packs * 0.01;
+        score = total - credit + packs * 0.01;
+        cost = total;
       } else {
         score = excess / amount + packs * 0.01;
       }
