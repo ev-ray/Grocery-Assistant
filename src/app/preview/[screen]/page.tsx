@@ -101,7 +101,7 @@ export default function Preview({ params }: { params: Promise<{ screen: string }
     const list = buildGroceryList(input);
     return (
       <>
-        <GroceriesView list={list} mealCount={picked.length} onOpenLine={() => {}} onAddToCart={() => {}} />
+        <GroceriesView list={list} recipeIds={picked} onOpenLine={() => {}} onAddToCart={() => {}} />
         <TabBar active="/groceries" groceryBadge={list.toBuy.length} />
       </>
     );

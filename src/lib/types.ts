@@ -35,6 +35,8 @@ export interface Recipe {
   servings: number;
   nutritionPerServing: { calories: number; protein: number; carbs: number; fat: number };
   source: { name: string; url: string };
+  /** Dish photo served from /public. `from` names where it came from. */
+  image?: { src: string; from: string; url: string };
   equipment: string[];
   ingredients: RecipeIngredient[];
   steps: { title: string; text: string }[];

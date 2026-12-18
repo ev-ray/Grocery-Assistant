@@ -68,10 +68,10 @@ h2{font-size:24px;line-height:1.15;font-weight:700;letter-spacing:.2px;text-wrap
 @keyframes in{from{transform:scale(.94) translateY(10px);opacity:0}to{transform:none;opacity:1}}
 .stamp{position:absolute;top:18px;right:18px;padding:6px 14px;border-radius:14px;font-weight:700;font-size:15px;display:none}
 
-.votebar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 14px);display:flex;gap:14px;padding:10px;border-radius:40px;z-index:10}
-.vote{width:64px;height:64px;border-radius:32px;display:inline-flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;font-size:11px;font-weight:700;background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.06),0 6px 16px -6px rgba(30,24,12,.3);transition:transform .25s var(--spring)}
+.votebar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 18px);display:flex;align-items:center;gap:22px;z-index:10}
+.vote{width:64px;height:64px;border-radius:32px;display:inline-flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;font-size:11px;font-weight:700;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1px .5px rgba(255,255,255,.95),0 0 0 .5px rgba(0,0,0,.06),0 12px 28px -8px rgba(30,24,12,.35);transition:transform .25s var(--spring)}
 .vote:active{transform:scale(.88)}
-.vote.no{color:var(--no)}.vote.maybe{color:var(--maybe)}.vote.yes{color:#fff;background:linear-gradient(180deg,#2a9a62,#1c7448);width:76px;height:76px;border-radius:38px;margin-top:-6px}
+.vote.no{color:var(--no)}.vote.maybe{color:var(--maybe)}.vote.yes{color:#fff;background:linear-gradient(180deg,#2a9a62,#1c7448);width:78px;height:78px;border-radius:39px;box-shadow:inset 0 1px .5px rgba(255,255,255,.55),0 0 0 .5px rgba(0,60,30,.25),0 14px 30px -8px rgba(24,110,66,.6)}
 .vote svg{width:26px;height:26px}
 .vote.yes svg{width:30px;height:30px}
 
@@ -94,9 +94,9 @@ h2{font-size:24px;line-height:1.15;font-weight:700;letter-spacing:.2px;text-wrap
 textarea{width:100%;border:0;background:none;outline:none;font-size:17px;padding:16px 18px;min-height:110px;resize:none}
 textarea::placeholder{color:var(--ink3)}
 
-.navbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 14px);width:min(calc(100% - 32px),520px);display:flex;gap:10px;padding:8px;border-radius:34px;z-index:10}
+.navbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 18px);width:min(calc(100% - 36px),520px);display:flex;gap:12px;z-index:10}
 .navbar .cap{flex:1}
-.navbar .back{flex:0 0 auto;padding:0 18px;color:var(--ink)}
+.navbar .back{flex:0 0 auto;padding:0 22px;color:var(--ink)}
 
 /* Results */
 .stat{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 12px}
@@ -184,7 +184,7 @@ function intro(){
       ${names.length ? `<p class="small" style="margin:14px 6px 0">Already started</p><div class="voters">${names.map(n => `<button class="chip" data-name="${esc(n)}">${esc(n)}</button>`).join("")}</div>` : ""}
       <p id="status" class="status"></p>
     </section>`;
-  dock.innerHTML = `<div class="navbar glass"><button class="cap tinted" id="start">Start voting</button></div>`;
+  dock.innerHTML = `<div class="navbar"><button class="cap tinted" id="start">Start voting</button></div>`;
   const input = document.getElementById("name");
   document.getElementById("start").onclick = () => begin(input.value);
   input.onkeydown = e => { if (e.key === "Enter") begin(input.value); };
@@ -213,7 +213,7 @@ function dishes(){
   const next = DISHES[S.idx + 1];
   app.innerHTML = progress() + `
     <div style="display:flex;justify-content:space-between;align-items:center;margin:4px 2px 12px">
-      <span class="small"><b style="color:var(--ink)">${S.idx + 1}</b> of ${DISHES.length} dinners</span>
+      <span class="small"><b style="color:var(--ink)">${S.idx + 1}</b> of ${DISHES.length} · Would you want this on a weeknight?</span>
       <button class="circle glass" id="undo" aria-label="Undo last vote" ${S.idx === 0 ? "disabled style=opacity:.35" : ""}>${ICON.undo}</button>
     </div>
     <div class="deck">
@@ -225,10 +225,9 @@ function dishes(){
         <div class="tx"><h2>${esc(d.t)}</h2><p class="sub" style="margin-top:4px">${esc(d.s)}</p><p class="small" style="margin-top:8px">${esc(d.c)}</p></div>
       </article>
     </div>
-    ${next ? `<link rel="preload" as="image" href="img/${next.id}.jpg">` : ""}
-    <p class="small" style="text-align:center;margin-top:16px">Would you be excited to eat this on a weeknight?</p>`;
+    ${next ? `<link rel="preload" as="image" href="img/${next.id}.jpg">` : ""}`;
   dock.innerHTML = `
-    <div class="votebar glass" role="group" aria-label="Vote">
+    <div class="votebar" role="group" aria-label="Vote">
       <button class="vote no" data-v="no">${ICON.no}<span>Pass</span></button>
       <button class="vote yes" data-v="yes">${ICON.yes}<span>Yes</span></button>
       <button class="vote maybe" data-v="maybe">${ICON.maybe}<span>Maybe</span></button>
@@ -296,7 +295,7 @@ function details(){
 }
 
 function navButtons(prev, next, label = "Next"){
-  dock.innerHTML = `<div class="navbar glass"><button class="cap back" id="prev">Back</button><button class="cap tinted" id="next">${label}</button></div>`;
+  dock.innerHTML = `<div class="navbar"><button class="cap back glass" id="prev">Back</button><button class="cap tinted" id="next">${label}</button></div>`;
   document.getElementById("prev").onclick = () => { if (prev === "dishes") S.idx = Math.max(0, DISHES.length - 1); go(prev); };
   document.getElementById("next").onclick = () => go(next);
 }
@@ -317,7 +316,7 @@ function done(){
     </div>
     <p class="small" style="margin:10px 6px 0">${people.map(p => `${esc(p.name.slice(0,1).toUpperCase())} = ${esc(p.name)}`).join(", ")}</p>
     <p id="status" class="status"></p>`;
-  dock.innerHTML = `<div class="navbar glass"><button class="cap back" id="prev">Edit answers</button><button class="cap tinted" id="copy">Copy results</button></div>`;
+  dock.innerHTML = `<div class="navbar"><button class="cap back glass" id="prev">Edit answers</button><button class="cap tinted" id="copy">Copy results</button></div>`;
   document.getElementById("prev").onclick = () => go("details");
   document.getElementById("copy").onclick = async () => {
     try { await navigator.clipboard.writeText(JSON.stringify(people.map(({step, idx, ...a}) => a), null, 1)); setStatus("Copied. Paste it to Claude if it can’t see your votes."); }

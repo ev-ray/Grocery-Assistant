@@ -11,6 +11,7 @@ const TABS = [
   { href: "/kitchen", label: "Kitchen", Icon: Refrigerator },
 ] as const;
 
+/** Floating glass tab bar. */
 export function TabBar({ groceryBadge, active }: { groceryBadge?: number; active?: string }) {
   const pathname = usePathname();
   const current =
@@ -19,16 +20,14 @@ export function TabBar({ groceryBadge, active }: { groceryBadge?: number; active
       (pathname === "/" || pathname.startsWith("/recipes") ? "/" : ""));
 
   return (
-    <nav className="tabbar" aria-label="Main">
-      <div className="tabbar-inner">
-        {TABS.map(({ href, label, Icon }) => (
-          <Link key={href} href={href} className="tab" aria-current={current === href ? "page" : undefined}>
-            <Icon size={24} strokeWidth={current === href ? 2.1 : 1.7} aria-hidden />
-            {label}
-            {href === "/groceries" && groceryBadge ? <span className="tab-badge num">{groceryBadge}</span> : null}
-          </Link>
-        ))}
-      </div>
+    <nav className="tabbar glass" aria-label="Main">
+      {TABS.map(({ href, label, Icon }) => (
+        <Link key={href} href={href} className="tab" aria-current={current === href ? "page" : undefined}>
+          <Icon size={23} strokeWidth={current === href ? 2.2 : 1.8} aria-hidden />
+          {label}
+          {href === "/groceries" && groceryBadge ? <span className="tab-badge num">{groceryBadge}</span> : null}
+        </Link>
+      ))}
     </nav>
   );
 }

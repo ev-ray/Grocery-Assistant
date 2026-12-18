@@ -3,7 +3,7 @@
 import { Search, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
 import { NavBar } from "@/components/NavBar";
-import { RecipeRow } from "@/components/RecipeRow";
+import { RecipeCard } from "@/components/RecipeCard";
 import type { Suggestion } from "@/lib/planner";
 import type { Recipe } from "@/lib/types";
 import { joinList, shortIngredientName } from "@/lib/text";
@@ -31,7 +31,7 @@ export function MenuView({ recipes, pickedIds, target, suggestions, averageStars
   const matches = (r: Recipe) =>
     !q || [r.title, r.subtitle, r.cuisine, ...r.tags].some((t) => t.toLowerCase().includes(q));
 
-  const pickedRecipes = pickedIds.map((id) => byId.get(id)).filter((r): r is Recipe => !!r && matches(r));
+  const pickedRecipes = pickedIds.map((id) => byId.get(id)).filter((r): r is Recipe => !!r);
 
   let rest = recipes.filter((r) => !picked.has(r.id) && matches(r));
   if (sort === "fit") {
@@ -61,57 +61,60 @@ export function MenuView({ recipes, pickedIds, target, suggestions, averageStars
     <div className="screen">
       <NavBar title="Menu" large />
       <div className="content">
-        <div className="inset" style={{ marginBottom: 16 }}>
-          <label className="search-field">
-            <Search size={17} aria-hidden />
+        <section className="section" aria-labelledby="next-order" style={{ marginBottom: 18 }}>
+          <div className="section-head">
+            <h2 className="t-title2" id="next-order">Next order</h2>
+            <span className="progress" aria-label={`${pickedIds.length} of ${target} dinners picked`}>
+              {Array.from({ length: target }, (_, i) => (
+                <i key={i} className={i < pickedIds.length ? "on" : undefined} />
+              ))}
+            </span>
+          </div>
+          <div className="shelf">
+            {pickedRecipes.map((r, i) => (
+              <RecipeCard
+                key={r.id}
+                recipe={r}
+                picked
+                onToggle={() => onToggle(r.id)}
+                variant="shelf"
+                priority={i < 2}
+              />
+            ))}
+            {remaining > 0 && (
+              <button type="button" className="shelf-empty" onClick={onFillWeek}>
+                <span className="t-headline" style={{ color: "var(--label)" }}>
+                  {pickedIds.length === 0 ? `Pick ${target} dinners` : `${remaining} more to go`}
+                </span>
+                <span className="t-footnote">
+                  {pickedIds.length === 0
+                    ? "Tap + on any recipe, or let the app choose a week that shares ingredients."
+                    : "Let the app choose ones that use up what this week leaves over."}
+                </span>
+                <span className="action t-subhead">
+                  <Sparkles size={16} aria-hidden />
+                  {pickedIds.length === 0 ? "Pick for me" : `Pick ${remaining} for me`}
+                </span>
+              </button>
+            )}
+          </div>
+        </section>
+
+        <section className="section" aria-labelledby="all-recipes">
+          <div className="section-head">
+            <h2 className="t-title2" id="all-recipes">Recipes</h2>
+          </div>
+          <label className="search-field" style={{ marginBottom: 12 }}>
+            <Search size={18} aria-hidden />
             <input
               type="search"
-              placeholder="Search recipes"
+              placeholder="Search by dish, cuisine or ingredient"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               aria-label="Search recipes"
             />
           </label>
-        </div>
-
-        <section className="section" aria-labelledby="next-order">
-          <div className="section-header plain" id="next-order">
-            <span>Next order</span>
-            <span className="t-subhead secondary num" style={{ fontWeight: 400 }}>
-              {pickedIds.length} of {target} dinners
-            </span>
-          </div>
-          {pickedRecipes.length > 0 ? (
-            <div className="group">
-              {pickedRecipes.map((r) => (
-                <RecipeRow key={r.id} recipe={r} picked onToggle={() => onToggle(r.id)} stars={averageStars.get(r.id)} />
-              ))}
-            </div>
-          ) : (
-            <div className="group">
-              <div className="row">
-                <div className="row-main">
-                  <div className="row-title">No dinners picked yet</div>
-                  <div className="row-sub">Tap + on a recipe, or let the app pick a week that shares ingredients.</div>
-                </div>
-              </div>
-            </div>
-          )}
-          {remaining > 0 && (
-            <div style={{ marginTop: 12 }}>
-              <button type="button" className="button tinted" onClick={onFillWeek}>
-                <Sparkles size={18} aria-hidden />
-                {pickedIds.length === 0 ? `Pick ${target} dinners for me` : `Pick ${remaining} more for me`}
-              </button>
-            </div>
-          )}
-        </section>
-
-        <section className="section" aria-labelledby="all-recipes">
-          <div className="section-header plain" id="all-recipes">
-            <span>Recipes</span>
-          </div>
-          <div className="segmented" style={{ marginBottom: 12 }} role="group" aria-label="Sort recipes">
+          <div className="segmented" style={{ marginBottom: 18 }} role="group" aria-label="Sort recipes">
             {(
               [
                 ["fit", "Best fit"],
@@ -125,9 +128,9 @@ export function MenuView({ recipes, pickedIds, target, suggestions, averageStars
             ))}
           </div>
           {rest.length > 0 ? (
-            <div className="group">
+            <div className="stack" style={{ gap: 18 }}>
               {rest.map((r) => (
-                <RecipeRow
+                <RecipeCard
                   key={r.id}
                   recipe={r}
                   picked={false}
@@ -138,7 +141,9 @@ export function MenuView({ recipes, pickedIds, target, suggestions, averageStars
               ))}
             </div>
           ) : (
-            <p className="t-subhead secondary inset">No recipes match “{query}”.</p>
+            <p className="t-subhead secondary" style={{ padding: "0 6px" }}>
+              No recipes match “{query}”.
+            </p>
           )}
         </section>
       </div>

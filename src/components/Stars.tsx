@@ -1,7 +1,7 @@
 import { Star } from "lucide-react";
 
 export function Stars({ value, size = 13 }: { value: number; size?: number }) {
-  const rounded = Math.round(value * 2) / 2;
+  const rounded = Math.round(value);
   return (
     <span className="stars" aria-label={`${value.toFixed(1)} out of 5 stars`}>
       {[1, 2, 3, 4, 5].map((n) => (
@@ -9,7 +9,7 @@ export function Stars({ value, size = 13 }: { value: number; size?: number }) {
           key={n}
           size={size}
           strokeWidth={1.8}
-          fill={n <= rounded ? "currentColor" : n - 0.5 === rounded ? "url(#half)" : "none"}
+          fill={n <= rounded ? "currentColor" : "none"}
           aria-hidden
         />
       ))}
