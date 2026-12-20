@@ -7,7 +7,8 @@
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "copy:check": "node scripts/copy-check.cjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -23,6 +24,7 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "avoid-ai-writing-detector": "^3.42.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.31",
     "typescript": "^5",

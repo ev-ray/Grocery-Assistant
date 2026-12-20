@@ -65,7 +65,7 @@ export default function KitchenPage() {
               <Plus size={20} aria-hidden /> Add something you have
             </button>
           </div>
-          <p className="section-foot">Leftovers from each order land here, so the next week’s list buys less.</p>
+          <p className="section-foot">Leftovers from each order are added here, so you buy less next week.</p>
         </section>
 
         <section className="section">

@@ -149,7 +149,7 @@ export function GroceriesView({ list, recipeIds, onOpenLine, cartUrl, onCartOpen
             <div className="card">
               <p className="row t-subhead secondary">{list.staples.map((l) => l.ingredient.name.toLowerCase()).join(", ")}</p>
             </div>
-            <p className="section-foot">Running low on one? Mark it in Kitchen and it’s added to the next order.</p>
+            <p className="section-foot">If one runs low, mark it in Kitchen and it’s added to the next order.</p>
           </section>
         )}
       </div>

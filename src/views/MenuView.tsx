@@ -89,7 +89,7 @@ export function MenuView({ recipes, pickedIds, target, suggestions, averageStars
                 <span className="t-footnote">
                   {pickedIds.length === 0
                     ? "Tap + on any recipe, or let the app choose a week that shares ingredients."
-                    : "Let the app choose ones that use up what this week leaves over."}
+                    : "Let the app choose dinners that use up what your picks leave over."}
                 </span>
                 <span className="action t-subhead">
                   <Sparkles size={16} aria-hidden />

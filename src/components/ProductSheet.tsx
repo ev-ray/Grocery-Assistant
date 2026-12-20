@@ -148,7 +148,7 @@ function ProductEditor({ ingredient, line }: { ingredient: Ingredient; line: Lis
               Add another size
             </button>
           )}
-          {options.length > 1 && <p className="section-foot">With more than one size, the app buys whichever costs less for what you need.</p>}
+          {options.length > 1 && <p className="section-foot">With more than one size, the app picks whichever costs less for what you need.</p>}
         </section>
       )}
 
